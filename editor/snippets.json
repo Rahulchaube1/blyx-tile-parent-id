@@ -1,0 +1,12 @@
+{
+  "tile_parent_id": {
+    "prefix": "tile_parent_id",
+    "body": "tile_parent_id(${1:tile}, ${2:width})",
+    "description": "Tile Parent Id \u00b7 Map a row-major square tile ID into its parent in an even-width tile level. Reject invalid IDs and odd widths."
+  },
+  "Import tile_parent_id": {
+    "prefix": "use_tile_parent_id",
+    "body": "use vendor::tile_parent_id::tile_parent_id;",
+    "description": "Import the installed Tile Parent Id module"
+  }
+}
