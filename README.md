@@ -6,6 +6,9 @@ Map a row-major square tile ID into its parent in an even-width tile level. Reje
 
 Geometry, maps and layout · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-tile-parent-id](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-tile-parent-id.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-tile-parent-id)
+
 ## Function
 
 ```blyx
